@@ -35,13 +35,14 @@ with-metadata.png: Removed 1 metadata blocks (PNG iTXt)
 
 ## Feature comparison
 
-| Feature | Free MIT Starter | Full Offline Pro Studio |
+| Feature | Free MIT Starter | Privacy Photo & Batch File Toolkit v1.1 ($4) |
 | --- | --- | --- |
 | Photos | Local JPEG and PNG metadata inspection and stripping | Visual photo redaction studio |
 | Filenames | Dry-run regex preview | Batch rename with rollback manifest |
+| Languages (v1.1) | English CLI | Built-in 6-language offline UI (EN / 日本語 / 简体中文 / 繁體中文 / Español / Deutsch) |
 | Data and automation | Two local commands | CSV and XLSX diff, offline browser studio, and four AI skills |
 
-[Free interactive browser demo](https://knowhy.itch.io/privacy-photo-file-toolkit) · [$9 Pro Kit on Gumroad](https://orientai.gumroad.com/l/privacy-photo-file-toolkit) · [Pro Kit on Ko-fi](https://ko-fi.com/s/1c09626c7a) · [$39 8-in-1 Complete Bundle](https://orientai.gumroad.com/l/knowhy-complete-bundle)
+[Free interactive browser demo](https://knowhy.itch.io/privacy-photo-file-toolkit) · [$4 Full Kit v1.1 on Gumroad](https://orientai.gumroad.com/l/privacy-photo-file-toolkit) · [$4 on Ko-fi](https://ko-fi.com/s/1c09626c7a) · [$19 8-in-1 Complete Bundle v1.1 (Save 51%)](https://orientai.gumroad.com/l/knowhy-complete-bundle) ([Ko-fi](https://ko-fi.com/s/416e113a4d) · [itch.io](https://itch.io/s/230808/knowhy-studio-complete-offline-bundle-8-in-1))
 
 ## License
 
