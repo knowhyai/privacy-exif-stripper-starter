@@ -1,5 +1,7 @@
 # Privacy EXIF Stripper Starter
 
+> **Live browser demo & full guide (zero upload):** [https://skill.knowhy.net/skills/privacy-photo-file-toolkit/](https://skill.knowhy.net/skills/privacy-photo-file-toolkit/) · [All 12 Offline Skills](https://skill.knowhy.net/)
+
 Strip local JPEG metadata and all PNG text, EXIF, and timestamps, then preview regex filename changes.
 
 ![Photo metadata preview in the Privacy Photo and File Toolkit](assets/preview.png)
